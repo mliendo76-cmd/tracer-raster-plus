@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 512 512" role="img" aria-labelledby="icon-title">
+<title id="icon-title">Tracer Raster Plus — Icono QGIS</title>
+<defs>
+  <linearGradient id="boltGradient" gradientUnits="userSpaceOnUse" x1="258" y1="83" x2="165" y2="509">
+    <stop stop-color="#0068E8"/><stop offset=".34" stop-color="#009EE5"/>
+    <stop offset=".62" stop-color="#00B9A1"/><stop offset="1" stop-color="#00D95D"/>
+  </linearGradient>
+  <linearGradient id="pixelGradient" gradientUnits="userSpaceOnUse" x1="110" y1="160" x2="210" y2="332">
+    <stop stop-color="#0049EE"/><stop offset=".52" stop-color="#00A7EC"/><stop offset="1" stop-color="#00C98A"/>
+  </linearGradient>
+  <linearGradient id="upperFacet" gradientUnits="userSpaceOnUse" x1="400" y1="75" x2="230" y2="300">
+    <stop stop-color="#0051D3"/><stop offset="1" stop-color="#008DBD"/>
+  </linearGradient>
+  <linearGradient id="lowerFacet" gradientUnits="userSpaceOnUse" x1="370" y1="215" x2="145" y2="500">
+    <stop stop-color="#007CD8"/><stop offset=".60" stop-color="#008FA4"/><stop offset="1" stop-color="#00C85E"/>
+  </linearGradient>
+  <clipPath id="symbolClip"><path d="M423 61 L338 208 H415 L332 314 H391 L137 509 L238 378 H153 L233 296 H155
+L200 254 Q208 246 197 239 Q192 235 185 235 H155 Q140 235 140 250 V301
+Q140 314 153 314 H164 Q175 314 175 325 V339 Q175 349 165 349 H150
+Q140 349 140 339 V326 Q140 315 128 315 H73 Q60 315 60 302 V248 Q60 235 73 235
+H126 Q140 235 140 222 V175 Q140 162 153 162 H201 Q213 162 213 150 V137
+Q213 127 223 127 H238 Q248 127 248 137 V152 Q248 162 238 162 H226
+Q213 162 213 175 V217 Q213 228 224 228 Q228 228 232 224 Z"/></clipPath>
+</defs>
+<g transform="translate(14.5 -29)"><g id="tracer-raster-symbol">
+  <path d="M423 61 L338 208 H415 L332 314 H391 L137 509 L238 378 H153 L233 296 H155
+L200 254 Q208 246 197 239 Q192 235 185 235 H155 Q140 235 140 250 V301
+Q140 314 153 314 H164 Q175 314 175 325 V339 Q175 349 165 349 H150
+Q140 349 140 339 V326 Q140 315 128 315 H73 Q60 315 60 302 V248 Q60 235 73 235
+H126 Q140 235 140 222 V175 Q140 162 153 162 H201 Q213 162 213 150 V137
+Q213 127 223 127 H238 Q248 127 248 137 V152 Q248 162 238 162 H226
+Q213 162 213 175 V217 Q213 228 224 228 Q228 228 232 224 Z" fill="url(#boltGradient)"/>
+  <g clip-path="url(#symbolClip)">
+    <path d="M58 120 H255 V228 L155 296 L233 296 L153 378 H55 Z" fill="url(#pixelGradient)"/>
+    <path d="M423 61 L338 208 L232 310 L274 224 Z" fill="url(#upperFacet)"/>
+    <path d="M415 208 L332 314 L137 509 L248 363 L277 284 Z" fill="url(#lowerFacet)" opacity=".72"/>
+    <path d="M153 378 L233 296 L283 293 L238 378 Z" fill="#00D66D" opacity=".58"/>
+  </g>
+  <path id="plus" d="M270 236 Q270 229 277 229 H293 Q300 229 300 236 V268 H331 Q338 268 338 275 V290 Q338 297 331 297 H300 V329 Q300 336 293 336 H277 Q270 336 270 329 V297 H240 Q232 297 232 290 V275 Q232 268 240 268 H270 Z" fill="#FFFFFF"/>
+</g></g>
+</svg>

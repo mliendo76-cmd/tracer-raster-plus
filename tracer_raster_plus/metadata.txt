@@ -1,0 +1,21 @@
+[general]
+name=Tracer Raster Plus
+qgisMinimumVersion=3.40
+qgisMaximumVersion=4.99
+version=1.1.0
+description=Trazado de detalle, vectorización automática, reconstrucción de redes y polygonización de recintos cerrados.
+about=Desarrollado e integrado por EPM - Estudios y Proyectos Medioambientales 2012, SLU. Integra Raster Tracer 0.3.3 y AutoTracer 1.5.0. Versión 1.1: cuentagotas de ráster, paleta multicolor, vista previa sin capa, unión de extremos con A* y evidencia RGB, limpieza y fusión de red, generación de polígonos cerrados. GPL-2.0-or-later. Adaptación no oficial.
+author=EPM - Estudios y Proyectos Medioambientales 2012, SLU (desarrollo e integración); Mikhail Kondratyev (Raster Tracer); Pradip y Suchita Mitra (AutoTracer)
+email=
+repository=https://github.com/mliendo76-cmd/tracer-raster-plus
+tracker=https://github.com/mliendo76-cmd/tracer-raster-plus/issues
+homepage=https://github.com/mliendo76-cmd/tracer-raster-plus
+tags=raster, digitizing, vector, tracing, skeletonization
+category=Raster
+icon=icon.png
+experimental=True
+deprecated=False
+server=False
+hasProcessingProvider=False
+changelog=1.1.0: reconstrucción conservadora de redes y polygonización; cuentagotas directo, multicolor, previsualización, duplicados y componentes aislados; identidad visual con icono y logotipo propios; pruebas de regresión.
+    1.0.0: integración de trazado semiautomático y automático; ventana de vista, reconocimiento RGB, filtros, esqueletización y rutas topológicas, vista previa y ajuste manual del resultado.
