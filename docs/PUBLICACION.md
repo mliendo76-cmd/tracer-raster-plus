@@ -1,71 +1,56 @@
-# Publicación de Tracer Raster Plus en GitHub
+# Publicación de Tracer Raster Plus 1.1.0
 
-Guía para EPM — Estudios y Proyectos Medioambientales 2012, SLU.
+EPM — Estudios y Proyectos Medioambientales 2012, SLU.
 
-## Antes de publicar
+## Identidad y enlaces
 
-- [ ] Confirma qué cuenta u organización propietaria de GitHub alojará el proyecto.
-- [ ] Confirma con los autores de AutoTracer la discrepancia GPL/MIT, sin eliminar los avisos ya incluidos.
-- [ ] Confirma la autorización de distribución pública de la identidad gráfica y deja sus términos por escrito en los avisos. Revisa asimismo quién puede licenciar los nuevos cambios del proyecto.
-- [ ] Prueba esta versión en QGIS 4.2.3/Qt6/Windows 11; mientras tanto, mantén la indicación experimental.
-- [ ] Comprueba que no se incluyen datos confidenciales ni cartografía de terceros. Los ejemplos incluidos son sintéticos.
+| Campo | Valor |
+|---|---|
+| Nombre | Tracer Raster Plus |
+| Versión | 1.1.0 |
+| Estado | Estable; experimental=False |
+| Desarrollador e integrador | EPM — Estudios y Proyectos Medioambientales 2012, SLU |
+| Contacto | tracerrasterplus.epm@outlook.com |
+| Código y página principal | https://github.com/mliendo76-cmd/tracer-raster-plus |
+| Incidencias | https://github.com/mliendo76-cmd/tracer-raster-plus/issues |
+| Licencia del conjunto y gráficos autorizados | GPL-2.0-or-later |
+| Categoría | Raster |
+| QGIS mínimo/máximo | 3.40 / 4.2.3 |
+| Descripción (EN) | Semi-automatic raster tracing, automatic line vectorization, network reconstruction and polygonization. |
 
-## 1. Crear el repositorio
+## Preparación
 
-En GitHub crea un repositorio con nombre recomendado `tracer-raster-plus`. Puedes comenzar en privado hasta completar las comprobaciones anteriores. No generes otro README, .gitignore ni LICENSE, pues ya están incluidos.
+- [x] Repositorio público con código fuente, manual y licencias.
+- [x] Correo exclusivo de soporte proporcionado y confirmado por EPM.
+- [x] Distribución de logotipo e icono autorizada por EPM bajo GPL-2.0-or-later, manteniendo los derechos de marca.
+- [x] Metadatos en inglés y español, enlaces reales, dependencias y restricciones.
+- [x] Pruebas de regresión Linux y diagnóstico y pruebas manuales en QGIS 4.2.3 / Qt6 / Windows 11. Véase [VALIDACION.md](VALIDACION.md).
+- [x] Ejemplos sintéticos mínimos; documentación con capturas sin el mapa base visible ni los datos personales de la consola.
+- [ ] Aclarar con los autores de AutoTracer la discrepancia entre LICENSE (GPL v2 o posterior) y README (MIT), conservando ambos textos y atribuciones. Documentar la respuesta para los revisores; no se presupone una licencia dual.
+- [ ] Confirmar las pruebas adicionales que soliciten los revisores (macOS, otras versiones o flujos).
 
-Descripción recomendada: «Complemento QGIS para trazado de detalle, vectorización automática, reconstrucción de redes y polígonos. Desarrollado por EPM.»
+## Construcción reproducible
 
-## 2. Completar metadatos
-
-En `tracer_raster_plus/metadata.txt`, rellena las tres propiedades con la URL real del nuevo repositorio (se dejan vacías deliberadamente hasta conocerla):
-
-```ini
-repository=https://github.com/TU-CUENTA/tracer-raster-plus
-tracker=https://github.com/TU-CUENTA/tracer-raster-plus/issues
-homepage=https://github.com/TU-CUENTA/tracer-raster-plus
-```
-
-Sustituye TU-CUENTA por el nombre real de usuario u organización. Opcionalmente indica el correo de contacto público de EPM en `email`; no se ha inventado ni incluido un correo personal. No uses las direcciones de los proyectos originales para el soporte de Tracer Raster Plus.
-
-## 3. Subir los archivos
-
-Descomprime el paquete de código fuente. Sube **el contenido de la carpeta tracer-raster-plus**, no el ZIP, de modo que README.md y LICENSE estén en la raíz y `tracer_raster_plus/` sea la subcarpeta instalable.
-
-Con GitHub Desktop se puede agregar la carpeta local y publicar el repositorio. Alternativamente, desde la raíz de la carpeta, con Git configurado y autenticación de la cuenta autorizada:
-
-```bash
-git init -b main
-git add .
-git commit -m "Initial release of Tracer Raster Plus 1.1.0"
-git remote add origin https://github.com/TU-CUENTA/tracer-raster-plus.git
-git push -u origin main
-```
-
-La URL es un ejemplo: sustitúyela por la real. Si ya existe un repositorio no vacío, integra sus cambios; no fuerces el push. La carpeta .github contiene plantillas de incidencias y pull requests.
-
-## 4. Crear versión instalable
-
-Una vez completados los metadatos y hechas las comprobaciones previas, desde la raíz:
+Desde la raíz del código fuente:
 
 ```bash
 python scripts/build_plugin.py --release
 ```
 
-Se generan en `dist/` el ZIP instalable de QGIS y su archivo SHA-256. El ZIP de GitHub «Source code (zip)» no sirve para instalar directamente.
+Se generan el ZIP instalable y una suma SHA-256 en `dist/`. El ZIP contiene una sola carpeta raíz `tracer_raster_plus/` con `metadata.txt`, Python fuente, recursos, licencias y muestras sintéticas. No incluye ejecutables, bibliotecas compiladas ni cachés; los scripts de regresión permanecen en el repositorio. Los archivos PNG, WebP, GeoTIFF y GeoPackage son recursos y datos de prueba, no binarios ejecutables. No utilizar el ZIP automático «Source code (zip)» de GitHub para instalar el complemento.
 
-En Releases → Draft a new release:
+## Publicación en GitHub
 
-- Etiqueta: `v1.1.0`
-- Título: `Tracer Raster Plus 1.1.0 — EPM`
-- Descripción: copia el resumen de 1.1.0 en CHANGELOG.md y el estado de validación.
-- Adjunta el ZIP generado y SHA-256. No hace falta adjuntar otra copia de la licencia o del manual: están en el código y en el ZIP.
-- Mantén la release como **pre-release** mientras no se confirme QGIS 4.2.3.
+La etiqueta preliminar `v1.1.0` conserva la revisión histórica. La etiqueta final `1.1.0` identifica el código estable sin reescribir la historia publicada. La rama principal contiene el código y evidencias; el instalador puede distribuirse como activo de release o mediante un enlace GitHub a un commit de distribución.
 
-Verifica que los archivos y el tag correspondan al código comprometido. Guarda un borrador hasta completar todas las comprobaciones. Publica el repositorio y la release solo cuando tengas autorización.
+## Presentación en el catálogo oficial QGIS (pendiente)
 
-## 5. Visibilidad en QGIS
+1. Crea o utiliza una cuenta OSGeo: https://id.osgeo.org/
+2. Accede a https://plugins.qgis.org/ con esa cuenta y selecciona **Upload a plugin**.
+3. Selecciona el ZIP instalable construido con `--release`. Revisa metadatos, licencia, correo y las URL.
+4. Si el formulario lo solicita, aporta el manual, las capturas y el resumen técnico de este repositorio. Conviene adjuntar la respuesta de los autores de AutoTracer al resolver la discrepancia ya documentada.
+5. Presenta el complemento. Espera al análisis automático de seguridad y a la revisión de QGIS; responde a las observaciones que puedan emitir sus responsables.
 
-GitHub es suficiente para distribuir el ZIP manualmente. El repositorio oficial de plugins QGIS es una publicación adicional con su propia revisión y requisitos. Si deseas difundir allí, completa metadatos, contacto, licencia, documentación y pruebas según sus directrices; no se ha solicitado ni realizado ese registro.
+No se considera publicado en el catálogo oficial hasta obtener su aprobación. EPM debe confirmar la presentación y aceptar los términos aplicables con su cuenta OSGeo.
 
-Referencias: [GitHub — gestionar releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository), [QGIS — publicación de complementos](https://docs.qgis.org/3.44/en/docs/pyqgis_developer_cookbook/plugins/releasing.html).
+Directrices oficiales: [publicar un complemento](https://plugins.qgis.org/docs/publish), [proceso de aprobación](https://plugins.qgis.org/docs/approval), [seguridad](https://plugins.qgis.org/docs/security-scanning), [compatibilidad QGIS 4](https://plugins.qgis.org/docs/migrate-qgis4/).

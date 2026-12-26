@@ -19,7 +19,7 @@ Desarrollador de la adaptación, integración y extensiones: EPM — Estudios y 
 - https://github.com/Pradipkraze/autotracer
 - El archivo LICENSE de la distribución obtenida de QGIS declara GPL versión 2 o posterior. Se conserva sin modificar en LICENSE_AUTOTRACER.
 - El README de esa misma distribución menciona MIT. Se conserva sin modificar en README_AUTOTRACER_ORIGINAL.md; esta referencia no sustituye al archivo LICENSE.
-- Las declaraciones son discrepantes. Se adopta la opción conservadora de preparar el conjunto bajo GPL v2 o posterior y mantener ambas menciones; se recomienda confirmar la licencia con los autores antes de publicación pública.
+- Las declaraciones son discrepantes. Se adopta la opción conservadora de preparar el conjunto bajo GPL v2 o posterior y mantener ambas menciones; se recomienda solicitar confirmación a los autores y aportar dicha respuesta en la revisión del repositorio oficial QGIS; no se ha recibido una aclaración de los autores.
 
 ## Cambios de Tracer Raster Plus
 
@@ -32,7 +32,7 @@ LICENSE contiene el texto completo no modificado de GPL v2. Los derechos y aviso
 
 ## Identidad visual
 
-Los archivos de branding/ y el icono icon.png son los recursos visuales aportados para el proyecto y sus conversiones PNG. No se presume cesión de derechos de un tercero. Antes de publicación pública, el responsable debe confirmar que puede distribuirlos y documentar su licencia de forma expresa. La referencia a EPM como desarrollador no atribuye por sí sola la titularidad exclusiva de los recursos ni altera los derechos de los autores originales.
+Los archivos de branding/ y el icono icon.png son los recursos visuales aportados para el proyecto y sus conversiones PNG. No se presume cesión de derechos de un tercero. EPM ha confirmado el derecho de distribución y autoriza que estos archivos (icono, logotipo, SVG, WebP y PNG) se distribuyan bajo GPL-2.0-or-later, conforme a LICENSE. Esta autorización de derechos de autor no otorga derechos sobre marcas de terceros ni implica renuncia a los derechos de marca de EPM.
 
 Los archivos de ejemplo son datos sintéticos creados para la prueba del complemento, no cartografía oficial.
 

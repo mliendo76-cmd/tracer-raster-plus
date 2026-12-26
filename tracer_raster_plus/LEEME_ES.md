@@ -6,7 +6,7 @@
 
 **EPM — Estudios y Proyectos Medioambientales 2012, SLU**  
 Desarrollo e integración del complemento · Diciembre de 2026  
-QGIS 4.2.3 Belém do Pará (destino) · GPL-2.0-or-later · Experimental
+QGIS 4.2.3 Belém do Pará (validado) · GPL-2.0-or-later · Estable
 
 [Licencia](LICENSE) · [Créditos](COPYRIGHT.md)
 
@@ -19,7 +19,7 @@ No identifica por sí mismo el tipo semántico de cada elemento. Un camino, un r
 ## 2. Requisitos e instalación
 
 - QGIS con complementos Python habilitados; destino principal QGIS 4.2.3 / Qt6 / Python 3.12 en Windows 11.
-- Pruebas de esta versión: QGIS 3.40.6 / Qt5 en Linux. La 1.0.0 fue probada por el usuario en QGIS 4.2.3; la 1.1.0 aún debe validarse en esa instalación.
+- Pruebas de esta versión: QGIS 3.40.6 / Qt5 en Linux y QGIS 4.2.3 / Qt 6.11.0 / Python 3.12.15 / GDAL 3.13.3 en Windows 11. Se verificaron los motores y geometrías mediante diagnóstico y los cuatro modos principales a través de la interfaz. No constituye certificación de todas las plataformas o cartografías.
 - Bibliotecas PyQGIS, NumPy y GDAL incluidas normalmente en QGIS. No instales dependencias adicionales mediante pip desde la consola de QGIS.
 - GeoTIFF local con transformación afín, CRS válido, profundidad Byte (8 bits), RGB, grises o paleta RGB.
 

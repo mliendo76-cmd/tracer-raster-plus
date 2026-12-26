@@ -24,11 +24,11 @@ El ZIP instalable de este proyecto incluye los archivos Python fuente; no se deb
 | AutoTracer 1.5.0 | GPL v2 o posterior según [LICENSE original](../tracer_raster_plus/LICENSE_AUTOTRACER), y mención MIT según [README original](../tracer_raster_plus/README_AUTOTRACER_ORIGINAL.md). Autores: Pradip y Suchita Mitra. |
 | Tracer Raster Plus | Desarrollo e integración: EPM — Estudios y Proyectos Medioambientales 2012, SLU. Código combinado y cambios preparados bajo GPL-2.0-or-later. [Avisos de atribución](../NOTICE.md). |
 
-La MIT original es compatible con la integración GPL mientras se mantengan sus avisos. La contradicción entre los dos documentos de AutoTracer no queda resuelta por este texto: no se afirma que exista una licencia dual a elección del usuario. Antes de abrir el repositorio al público, conviene solicitar confirmación a sus autores y documentarla. No eliminar ninguno de los avisos de origen.
+La MIT original es compatible con la integración GPL mientras se mantengan sus avisos. La contradicción entre los dos documentos de AutoTracer no queda resuelta por este texto: no se afirma que exista una licencia dual a elección del usuario. Conviene solicitar confirmación a sus autores y documentarla antes de la revisión oficial de QGIS. No eliminar ninguno de los avisos de origen.
 
 ## Cartografía y recursos gráficos
 
-La licencia del complemento no otorga derechos sobre cartografía de terceros ni obliga, por sí sola, a licenciar bajo GPL las capas generadas mediante su utilización. Respeta las condiciones de la cartografía de entrada, su procedencia y los derechos que puedan afectar los resultados. El responsable del repositorio debe confirmar el derecho de distribución y la licencia de los logotipos SVG/WebP/PNG aportados y establecerla expresamente antes de publicar. No se atribuyen derechos de marca ni se promete exclusividad.
+La licencia del complemento no otorga derechos sobre cartografía de terceros ni obliga, por sí sola, a licenciar bajo GPL las capas generadas mediante su utilización. Respeta las condiciones de la cartografía de entrada, su procedencia y los derechos que puedan afectar los resultados. EPM ha autorizado expresamente la distribución de los recursos visuales originales del proyecto bajo GPL-2.0-or-later, sin renunciar a sus derechos de marca. Consulta [los avisos](../NOTICE.md). No se licencia la cartografía ni los elementos de terceros.
 
 ## Ausencia de garantía
 

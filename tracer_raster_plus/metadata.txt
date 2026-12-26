@@ -1,21 +1,23 @@
 [general]
 name=Tracer Raster Plus
 qgisMinimumVersion=3.40
-qgisMaximumVersion=4.99
+qgisMaximumVersion=4.2.3
 version=1.1.0
-description=Trazado de detalle, vectorización automática, reconstrucción de redes y polygonización de recintos cerrados.
-about=Desarrollado e integrado por EPM - Estudios y Proyectos Medioambientales 2012, SLU. Integra Raster Tracer 0.3.3 y AutoTracer 1.5.0. Versión 1.1: cuentagotas de ráster, paleta multicolor, vista previa sin capa, unión de extremos con A* y evidencia RGB, limpieza y fusión de red, generación de polígonos cerrados. GPL-2.0-or-later. Adaptación no oficial.
+description=Semi-automatic raster tracing, automatic line vectorization, network reconstruction and polygonization.
+about=Developed and integrated by EPM (Estudios y Proyectos Medioambientales 2012, SLU). Independent adaptation of Raster Tracer 0.3.3 and AutoTracer 1.5.0. Trace lines between clicked points, extract lines by RGB or intensity, preview and repair networks, remove duplicates, merge chains and generate polygons from closed linework.
+    Requires PyQGIS, NumPy and GDAL (normally bundled with QGIS); no additional plugin or Python package is required. Input: local georeferenced 8-bit raster (RGB, grayscale or indexed RGB); direct WMS/WMTS/XYZ and rendered styles are not processed. Tested on QGIS 3.40.6/Qt5 (Linux) and 4.2.3/Qt6 (Windows 11). GPL-2.0-or-later; see LICENSE and original notices.
+    ES: Trazado de detalle, vectorización automática RGB, reconstrucción de redes y generación de polígonos. Manual y pruebas disponibles en GitHub.
 author=EPM - Estudios y Proyectos Medioambientales 2012, SLU (desarrollo e integración); Mikhail Kondratyev (Raster Tracer); Pradip y Suchita Mitra (AutoTracer)
-email=
+email=tracerrasterplus.epm@outlook.com
 repository=https://github.com/mliendo76-cmd/tracer-raster-plus
 tracker=https://github.com/mliendo76-cmd/tracer-raster-plus/issues
 homepage=https://github.com/mliendo76-cmd/tracer-raster-plus
-tags=raster, digitizing, vector, tracing, skeletonization
+tags=raster, digitizing, vector, tracing, skeletonization, network, polygonization
 category=Raster
 icon=icon.png
-experimental=True
+experimental=False
 deprecated=False
 server=False
 hasProcessingProvider=False
-changelog=1.1.0: reconstrucción conservadora de redes y polygonización; cuentagotas directo, multicolor, previsualización, duplicados y componentes aislados; identidad visual con icono y logotipo propios; pruebas de regresión.
+changelog=1.1.0: reconstrucción conservadora de redes y polygonización; cuentagotas directo, multicolor, previsualización, duplicados y componentes aislados; identidad visual con icono y logotipo propios; pruebas de regresión y validación funcional en QGIS 4.2.3/Qt6/Windows 11; versión estable.
     1.0.0: integración de trazado semiautomático y automático; ventana de vista, reconocimiento RGB, filtros, esqueletización y rutas topológicas, vista previa y ajuste manual del resultado.

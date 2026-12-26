@@ -26,6 +26,10 @@ def build(output, release=False):
                     or "tu-cuenta" in url.geturl().lower()
                     or url.netloc.lower() in {"example.com", "example.org"}):
                 raise ValueError(f"Complete the real {key} URL in metadata.txt first.")
+        if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", info.get("email", "")):
+            raise ValueError("Provide the confirmed public support email in metadata.txt.")
+        if info.getboolean("experimental", fallback=True):
+            raise ValueError("Stable release requires experimental=False.")
     required = ("__init__.py", "metadata.txt", "LICENSE", "LICENSE_AUTOTRACER",
                 "LICENSE_RASTER_TRACER_MIT", "COPYRIGHT.md", "LEEME_ES.md", "icon.png",
                 "README_AUTOTRACER_ORIGINAL.md")
@@ -34,7 +38,7 @@ def build(output, release=False):
             raise FileNotFoundError(name)
     output.mkdir(parents=True, exist_ok=True)
     target = output / f"Tracer_Raster_Plus_{version}_EPM_QGIS_4.2.3.zip"
-    excluded = {"__pycache__", ".git", ".pytest_cache", ".DS_Store", "Thumbs.db"}
+    excluded = {"__pycache__", ".git", ".pytest_cache", ".DS_Store", "Thumbs.db", "tests"}
     with zipfile.ZipFile(target, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for path in sorted(PLUGIN.rglob("*")):
             rel = path.relative_to(PLUGIN)
@@ -55,6 +59,8 @@ def build(output, release=False):
             raise RuntimeError("ZIP verification failed")
         names = set(z.namelist())
         assert all(f"tracer_raster_plus/{name}" in names for name in required)
+        if target.stat().st_size > 25 * 1024 * 1024:
+            raise ValueError("Package exceeds the QGIS plugin repository size limit.")
     digest = hashlib.sha256(target.read_bytes()).hexdigest()
     target.with_suffix(target.suffix + ".sha256").write_text(f"{digest}  {target.name}\n", encoding="utf-8")
     return target, digest
@@ -62,7 +68,7 @@ def build(output, release=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
-    parser.add_argument("--release", action="store_true", help="Require real project URLs in metadata")
+    parser.add_argument("--release", action="store_true", help="Require real project URLs, public support email and stable metadata")
     args = parser.parse_args()
     try:
         path, digest = build(args.output, args.release)

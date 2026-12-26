@@ -1,6 +1,6 @@
 # Historial de cambios
 
-## 1.1.0 — 2026-12-26 (experimental)
+## 1.1.0 — 2026-12-26 (estable)
 
 Desarrollo e integración: EPM — Estudios y Proyectos Medioambientales 2012, SLU.
 
@@ -12,7 +12,8 @@ Desarrollo e integración: EPM — Estudios y Proyectos Medioambientales 2012, S
 - Polygonización de recintos cerrados y cálculo de área en unidades cuadradas del CRS.
 - Nuevos icono y logotipo en QGIS y datos sintéticos de prueba.
 - Preparación del código, avisos de licencias originales, manual, documentación y construcción reproducible para GitHub.
-- Pruebas de regresión efectuadas en QGIS 3.40.6/Qt5; validación en QGIS 4.2.3/Qt6 pendiente.
+- Pruebas de regresión efectuadas en QGIS 3.40.6/Qt5 (Linux) y validación de motores, geometrías e interfaz en QGIS 4.2.3/Qt6 (Windows 11). [Evidencias](docs/VALIDACION.md).
+- Paso de preliminar a estable: metadatos bilingües, documentación de pruebas y preparación para el repositorio oficial QGIS; sin cambios en los motores probados.
 
 ## 1.0.0 — 2026-12-26
 

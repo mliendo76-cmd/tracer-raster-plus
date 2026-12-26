@@ -45,7 +45,7 @@ El empaquetado no requiere QGIS ni bibliotecas externas:
 python scripts/build_plugin.py
 ```
 
-El ZIP de salida se construye a partir de la carpeta fuente, con raíz `tracer_raster_plus/`; ignora cachés y bytecode, incluye licencias, documentación, datos de prueba y originales gráficos. También escribe la suma SHA-256. El modo `--release` comprueba que hayas completado las direcciones de repositorio, incidencias y página del proyecto. No realiza publicaciones ni resuelve permisos legales.
+El ZIP de salida se construye a partir de la carpeta fuente, con raíz `tracer_raster_plus/`; excluye cachés, bytecode y scripts de regresión (conservados en el repositorio), e incluye licencias, documentación, datos sintéticos y originales gráficos. También escribe la suma SHA-256. El modo `--release` comprueba que hayas completado las direcciones de repositorio, incidencias, página del proyecto, correo público y estado estable. No realiza publicaciones ni resuelve permisos legales.
 
 No confundir con el ZIP automático "Source code" de GitHub, que contiene el repositorio entero y no es un ZIP instalable de QGIS.
 
@@ -56,4 +56,6 @@ No confundir con el ZIP automático "Source code" de GitHub, que contiene el rep
 - smoke_test.py: integración de QGIS, trazado con diferentes CRS, eventos, edición, vectorización, cancelación y restauración de la herramienta.
 - test_v11_gui.py: iconos, logotipo, cuentagotas, paleta, previsualización, red reconstruida y polygonización de recinto válido.
 
-Entorno local comprobado: QGIS 3.40.6 / Qt5 en Linux. Para 4.2.3 / Qt6 ejecuta la misma batería y los ejemplos manuales antes de retirar la etiqueta experimental. Revisa nuevos avisos y cambios de API y no cambies el rango declarado de compatibilidad sin probarlo.
+Entornos comprobados: QGIS 3.40.6 / Qt5 en Linux (las cuatro baterías anteriores) y QGIS 4.2.3 / Qt6 en Windows 11 (diagnóstico instalado y pruebas manuales). Consulta [VALIDACION.md](VALIDACION.md). No se afirma que la batería completa independiente se ejecutara en Windows. Revisa nuevos avisos y cambios de API; no amplíes el rango declarado de compatibilidad sin probarlo.
+
+El diagnóstico de la instalación se proporciona en [scripts/diagnose_installed.py](../scripts/diagnose_installed.py). Se ejecuta desde el editor de la consola Python del QGIS abierto, no cierra QGIS y no incorpora capas al proyecto.
